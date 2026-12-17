@@ -183,7 +183,7 @@ ${thresholdBlock.value}
 }`;
 
   return `
-import http from 'k6/http'
+`${'import'} http from 'k6/http';`
 import { sleep, check } from 'k6'
 
 ${optionsBlock}
